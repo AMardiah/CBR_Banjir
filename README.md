@@ -1,3 +1,5 @@
+Sistem Bantuan Pasca-Bencana Banjir Berbasis Machine Learning
+
 Deskripsi
 
 Program ini adalah aplikasi web untuk membantu petugas kebencanaan melakukan kaji cepat setelah banjir. Petugas memasukkan kondisi lapangan satu wilayah, lalu program menaksir tingkat risiko banjirnya dan menyarankan paket bantuan berdasarkan kasus historis yang paling mirip.
